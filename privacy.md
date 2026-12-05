@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacybeleid
 
-<p class="flauw">Laatst gewijzigd op 26 november 2026</p>
+<p class="flauw">Laatst gewijzigd op 5 december 2026</p>
 
 Je spreekt je waarnemingen in, bewaart ze op je telefoon en beslist zelf
 wanneer je ze naar waarnemingen.be of waarneming.nl verstuurt. De eerste keer
@@ -84,6 +84,9 @@ telefoon dat.
   je uit in Instellingen, met "Echt weer".
 - **De kaart** komt van Google Maps. Google ziet welk gebied je bekijkt en je
   IP-adres, niet welke vogel je zag.
+- **Tijdens een routetelling** volgt de app je plek ook met het scherm uit;
+  zie [Tellingen](#tellingen). Buiten een telling volgt ze je plek nooit op
+  de achtergrond.
 
 ## Versturen naar waarnemingen.be of waarneming.nl
 
@@ -106,6 +109,34 @@ beveiligde opslag van je telefoon, niet in de database van KLAPekster. Met
 
 Wat waarnemingen.be en waarneming.nl daarna met je waarnemingen doen, staat
 in hun eigen privacybeleid.
+
+## Tellingen
+
+Start je in de app een telling, dan houdt de app bij welke waarnemingen
+erbij horen. Een telling gaat altijd rechtstreeks naar waarnemingen.be of
+waarneming.nl; daarvoor meld je je in de app aan, zoals hierboven bij
+rechtstreeks versturen.
+
+- **Je route.** Bij een routetelling houdt de app je plek bij zolang de
+  telling loopt, ook met het scherm uit of als je even een andere app
+  opent. Zo kan ze de route die je liep meesturen. Op Android staat er
+  zolang een melding dat KLAPekster je route bijhoudt, op een iPhone een
+  blauw tekentje bovenaan. Pauzeer of sluit je de telling af, dan stopt
+  het volgen. Daarvoor volstaat de toestemming om je plek te gebruiken
+  "bij gebruik van de app"; om "altijd" vraagt de app niet.
+- **Waar je route heen gaat.** Je route staat op je telefoon, en na het
+  aanmelden ook in de kopie bij je account, net als je waarnemingen.
+  Verstuur je de telling, dan gaat de route mee naar waarnemingen.be of
+  waarneming.nl. Ze komt niet in het logboek en niet in de
+  gebruikscijfers.
+- **Punten langs een route.** Bij een telling op vaste punten onthoudt de
+  app de punten waar je telde, voor de volgende keer. Heb je nog geen
+  punten, dan kan de app op jouw vraag je eerdere punttellingen op
+  waarnemingen.be ophalen en er punten uit voorstellen. Wat je overneemt,
+  komt bij je tellingen; de rest bewaart ze niet.
+
+Wat waarnemingen.be daarna met je telling doet, ook als je ze daar als PTT
+afwerkt, staat in hun eigen privacybeleid.
 
 ## Je eigen waarnemingen bekijken
 

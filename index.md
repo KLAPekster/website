@@ -152,6 +152,25 @@ vanzelf.
 <div><img class="uitsnede reeks" src="{{ '/assets/beeld/schermen/reeks.webp' | relative_url }}" alt="Reeks inspreken bij een watervogeltelling: 40 kolganzen, 12 wintertalingen, 3 kuifeenden en 2 tafeleenden, een regel die de app niet verstond, en een blauwe reiger, elk op een eigen regel" width="384" height="456" loading="lazy"></div>
 </div>
 
+## Tellen volgens een vaste werkwijze
+
+Tel je graag op een vaste manier, voor jezelf of voor een project? Start in
+het menu een telling. Je spreekt je vogels in zoals altijd, de app houdt bij
+wat bij de telling hoort, en aan het eind gaat alles in één keer naar
+waarnemingen.be of waarneming.nl.
+
+- **Punttelling**: tel alles vanaf één vaste plek, zo lang je wil.
+- **Routetelling**: tel alles terwijl je een route wandelt. De app houdt de
+  gelopen route bij, ook met je telefoon op slot in je zak.
+- **Punten langs een route**: stop en tel op vaste punten. De app telt per
+  punt vijf minuten af, onthoudt je punten voor de volgende keer en toont
+  ze op de kaart. In Vlaanderen helpt ze je daarna om de telling op
+  waarnemingen.be als PTT af te werken.
+
+Aan het eind zeg je of je alles genoteerd hebt. Zo weet waarnemingen.be ook
+welke soorten er niet waren. Een telling gaat rechtstreeks weg, dus je meldt
+je daarvoor in de app aan bij waarnemingen.be of waarneming.nl.
+
 ## Meer dan soort en aantal
 
 <div class="naast" markdown="1">
