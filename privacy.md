@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Privacybeleid
 
-<p class="flauw">Laatst gewijzigd op 5 december 2026</p>
+<p class="flauw">Laatst gewijzigd op 6 december 2026</p>
 
 Je spreekt je waarnemingen in, bewaart ze op je telefoon en beslist zelf
 wanneer je ze naar waarnemingen.be of waarneming.nl verstuurt. De eerste keer
@@ -197,14 +197,22 @@ versturen hoeveel er aankwamen, hoeveel foto's erbij waren en, als het
 misliep, een korte technische reden. Niet de waarnemingen zelf, niet je
 foto's, en nooit je wachtwoord of je sleutel.
 
+Doe je een telling, dan gaat er net zo een korte melding mee: welke
+soort telling (bijvoorbeeld een PTT), wanneer ze begon en eindigde, op
+hoeveel punten of hoe lang je telde, hoeveel waarnemingen erbij
+hoorden, en of ze verstuurd en afgewerkt is. Niet waar je telde, niet
+je route en niet de waarnemingen zelf.
+
 **Waarheen**: naar dezelfde database van KLAPekster bij Google (Firebase),
 versleuteld onderweg. De plek gaat mee afgerond op een kilometer. Alleen
 de maker kan erin.
 
 **Waarom**: om te zien waar de app verkeerd verstaat, en dat te verbeteren.
 
-**Hoe lang**: één maand. Daarna wordt het logboek vanzelf gewist, met alles
-wat erin staat. Je stemopname zelf wordt nooit gebruikt of bijgehouden.
+**Hoe lang**: één maand. Daarna wordt het logboek vanzelf gewist, met
+alles wat erin staat, behalve de meldingen over je tellingen: die
+blijven een jaar, zodat tellingen van winter tot winter te vergelijken
+zijn. Je stemopname zelf wordt nooit gebruikt of bijgehouden.
 
 **Uitzetten**: in de app, onder Instellingen, Privacy: "Help Klapekster beter
 verstaan". Er gaat dan nog één regel mee dat je het uitzette, en daarna
