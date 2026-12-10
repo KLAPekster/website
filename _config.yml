@@ -57,6 +57,9 @@ defaults:
 
 exclude:
   - README.md
+  # Tijdelijk verborgen (10 december 2026, op vraag van Olivier): de pagina
+  # Steunen. Terug tonen: deze regel weg en `steunen_tonen` hieronder op true.
+  - steunen.md
 
 # De pagina Steunen (/steunen/, plan: ontwerp/iphone-en-steunen/PLAN.md in de
 # app-repo). Vul `rekening` (het rekeningnummer, mag met spaties) en
@@ -69,3 +72,6 @@ rekening: "BE44 9795 3806 3045"
 begunstigde: "Olivier Fuchs"
 steun_binnen: 112
 steun_doel: 200
+# Tijdelijk uit (10 december 2026): geen link naar Steunen in de voettekst
+# en op de iPhone-pagina. Samen met `steunen.md` in `exclude` hierboven.
+steunen_tonen: false

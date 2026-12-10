@@ -24,7 +24,7 @@ verstuurt, meld je je één keer aan met je Apple-account.
 Stond je op de lijst? Dan kreeg je hierover ook een mail. Niets ontvangen?
 Kijk even in je spam.
 
-{% if site.rekening and site.rekening != '' %}
+{% if site.steunen_tonen and site.rekening and site.rekening != '' %}
 Dank aan iedereen die KLAPekster steunde. Apple vraagt elk jaar opnieuw 99 euro; wil je daarbij helpen, dan lees
 je op [Steunen]({{ '/steunen/' | relative_url }}) hoe.
 {% endif %}
