@@ -103,7 +103,11 @@ willen ingeven: aan de voederplaats, tijdens een wandeling of op de telpost.
   }
   .uitsnede.knoppen { --maat: 320px; }
   .uitsnede.gedrag { --maat: 300px; border: 1px solid var(--lijn); }
-  .uitsnede.reeks { --maat: 300px; border: 1px solid var(--lijn); }  @media (min-width: 1200px) {
+  .uitsnede.reeks { --maat: 300px; border: 1px solid var(--lijn); }
+  .uitsnede.ptt { --maat: 300px; border: 1px solid var(--lijn); }
+  /* De bron van een kaart onder een uitsnede (OpenStreetMap vraagt het). */
+  .bron { font-size: 13px; color: var(--grijs); text-align: center; margin: 6px 0 0; }
+  @media (min-width: 1200px) {
     .naast {
       display: grid;
       grid-template-columns: minmax(0, 720px) auto;
@@ -179,6 +183,9 @@ foto's toevoegen.
 
 ## Tellen volgens een vaste werkwijze
 
+<div class="naast" markdown="1">
+<div markdown="1">
+
 Tel je graag op een vaste manier, voor jezelf of voor een project? Start in
 het menu een telling. Je spreekt je vogels in zoals altijd, de app houdt bij
 wat bij de telling hoort, en aan het eind gaat alles in één keer naar
@@ -192,9 +199,15 @@ waarnemingen.be of waarneming.nl.
   ze op de kaart. In Vlaanderen helpt ze je daarna om de telling op
   waarnemingen.be als PTT af te werken.
 
+Bij het afronden zie je je punten en je vogels op de kaart.
+
 Aan het eind zeg je of je alles genoteerd hebt. Zo weet waarnemingen.be ook
 welke soorten er niet waren. Een telling gaat rechtstreeks weg, dus je meldt
 je daarvoor in de app aan bij waarnemingen.be of waarneming.nl.
+
+</div>
+<div><img class="uitsnede ptt" src="{{ '/assets/beeld/schermen/ptt-punten.webp' | relative_url }}" alt="Een PTT afronden: de twintig punten van de telling op de kaart, in een lus door Fort 5 en Hof ter Linden in Edegem, met eronder per punt het uur en de vogels" width="384" height="585" loading="lazy"><p class="bron">Kaart: © OpenStreetMap-bijdragers</p></div>
+</div>
 
 ## Zeldzame vogels in je buurt
 
