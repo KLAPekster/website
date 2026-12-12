@@ -105,6 +105,7 @@ willen ingeven: aan de voederplaats, tijdens een wandeling of op de telpost.
   .uitsnede.gedrag { --maat: 300px; border: 1px solid var(--lijn); }
   .uitsnede.reeks { --maat: 300px; border: 1px solid var(--lijn); }
   .uitsnede.ptt { --maat: 300px; border: 1px solid var(--lijn); }
+  .uitsnede.cirkels { --maat: 300px; border: 1px solid var(--lijn); }
   /* De bron van een kaart onder een uitsnede (OpenStreetMap vraagt het). */
   .bron { font-size: 13px; color: var(--grijs); text-align: center; margin: 6px 0 0; }
   @media (min-width: 1200px) {
@@ -207,6 +208,18 @@ je daarvoor in de app aan bij waarnemingen.be of waarneming.nl.
 
 </div>
 <div><img class="uitsnede ptt" src="{{ '/assets/beeld/schermen/ptt-punten.webp' | relative_url }}" alt="Een PTT afronden: de twintig punten van de telling op de kaart, in een lus door Fort 5 en Hof ter Linden in Edegem, met eronder per punt het uur en de vogels" width="384" height="585" loading="lazy"><p class="bron">Kaart: © OpenStreetMap-bijdragers</p></div>
+</div>
+
+<div class="naast" markdown="1">
+<div markdown="1">
+
+**Zeg waar de vogel zit.** Je kunt erbij zeggen waar de vogel zit: "zwarte
+specht roepend, zestig meter zuidoost". Kijk je op de kaart, dan zie je hem
+staan, met cirkels rond jou. Staat hij verkeerd, tik dan waar hij zat.
+Zonder kaart tellen kan even goed.
+
+</div>
+<div><img class="uitsnede cirkels" src="{{ '/assets/beeld/schermen/kaart-cirkels.webp' | relative_url }}" alt="De kaart met cirkels tijdens een punttelling op de Kalmthoutse Heide: cirkels op 25, 50 en 100 meter rond jou, vogels als bolletjes, en een kegel naar het zuidoosten naar een zwarte specht op 60 meter" width="384" height="400" loading="lazy"><p class="bron">Luchtfoto: Digitaal Vlaanderen</p></div>
 </div>
 
 ## Zeldzame vogels in je buurt
